@@ -1,7 +1,7 @@
 ## 🚀 I needed more pins...
 
 ### 🔧 Docker Image Generation
-- [Docker AVD](https://github.com/timherrm/docker-img-avd_universal)
+- [Docker AVD](https://github.com/timherrm/docker-img-avd)
 - [Docker Ansible](https://github.com/timherrm/docker-img-ansible)
 
 ### 💻 Forgejo Actions
