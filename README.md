@@ -3,6 +3,7 @@
 ### 🔧 Docker Image Generation
 - [Docker AVD](https://github.com/timherrm/docker-img-avd)
 - [Docker Ansible](https://github.com/timherrm/docker-img-ansible)
+- [Docker Ceph with Zabbix Agent](https://github.com/timherrm/docker-img-cephzabbix)
 
 ### 💻 Forgejo Actions
 
